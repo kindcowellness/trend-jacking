@@ -1,0 +1,4 @@
+# List of project dependencies
+requests
+flask
+# Other dependencies can be added here.
